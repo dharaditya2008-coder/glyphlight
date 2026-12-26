@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#000000">
+  <title>ASCII Video</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="screen" role="img" aria-label="Your video drawn in ASCII characters"></canvas>
+  <nav id="bar">
+    <label class="btn">Choose video<input id="file" type="file" accept="video/*"></label>
+    <button id="play" class="btn" disabled>Pause</button>
+    <button id="fit" class="btn">Show whole video</button>
+    <button id="sound" class="btn" disabled>Sound on</button>
+  </nav>
+  <p id="msg" aria-live="polite">Choose a video, or drop one anywhere on this page.</p>
+  <script src="ascii-video.js"></script>
+</body>
+</html>

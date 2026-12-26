@@ -1,0 +1,14 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { height: 100%; overflow: hidden; background: #000; font: 15px system-ui, sans-serif; color: #fff; }
+#screen { position: fixed; inset: 0; width: 100%; height: 100%; touch-action: none; }
+#bar {
+  position: fixed; left: 0; right: 0; bottom: 0; display: flex; flex-wrap: wrap;
+  gap: 8px; justify-content: center; transition: opacity .3s;
+  padding: 12px 12px calc(12px + env(safe-area-inset-bottom, 0px));
+}
+.btn { background: #000b; color: #fff; border: 1px solid #fff6; border-radius: 6px; padding: 10px 14px; font: inherit; cursor: pointer; }
+.btn:disabled { opacity: .4; cursor: default; }
+.btn:focus-visible, .btn:focus-within { outline: 2px solid #fff; }
+#file { position: absolute; opacity: 0; width: 1px; height: 1px; }
+#msg { position: fixed; top: 45%; width: 100%; padding: 0 24px; text-align: center; pointer-events: none; }
+.idle #bar:not(:focus-within) { opacity: 0; pointer-events: none; }
